@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Voice Assistant</string>
+    <string name="status_listening">Listening...</string>
+    <string name="error_recording_setup_failed">Recording setup failed</string>
+    <string name="error_recording_start_failed">Recording start failed</string>
+    <string name="status_processing">Processing...</string>
+    <string name="status_recording_too_short">Recording too short</string>
+    <string name="status_no_audio_recorded">No audio recorded</string>
+    <string name="status_press_and_hold">Press and hold to speak</string>
+    <string name="error_transcription_failed">Error: Transcription failed</string>
+    <string name="status_thinking">Thinking...</string>
+    <string name="error_could_not_understand_audio">Could not understand audio</string>
+    <string name="error_api_error">Error: API error</string>
+    <string name="error_gemini_request_failed">Error: Gemini request failed</string>
+    <string name="status_speaking">Speaking...</string>
+    <string name="error_no_gemini_response">Got no response from Gemini</string>
+    <string name="error_tts_failed">Error: Could not generate speech</string>
+    <string name="permission_granted_press_and_hold">Permission granted. Press and hold to speak.</string>
+    <string name="permission_denied_cannot_record">Permission denied. Cannot record audio.</string>
+</resources>
